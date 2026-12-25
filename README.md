@@ -2,7 +2,7 @@
 
 You are a cat. It is 3 a.m. Eat something questionable, ruin enough prized possessions to meet the night's quota, then nap in your bed before sunrise.
 
-**Play: https://lcc-works.github.io/catbarfsim/**
+**Play: https://lucasso-picasso/catbarfsim/**
 
 | Control | Action |
 |---|---|
